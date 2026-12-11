@@ -11,4 +11,4 @@ uvicorn server.app.main:app --reload
 ```
 
 Branding is controlled by `APP_NAME`, `FRONTEND_URL`, `BACKEND_URL` and
-`GOOGLE_REDIRECT_URI` in `.env`. See ../BRANDING.md.
+`GOOGLE_REDIRECT_URI` in `.env`.

@@ -2,7 +2,7 @@ from pydantic_settings import BaseSettings
 from typing import Optional
 
 class Settings(BaseSettings):
-    # Branding (white-label): override per deployment via env
+    # Branding: override per deployment via env
     APP_NAME: str = "Acme Lab"
     BACKEND_URL: str = "https://app.example.com/api"
 

@@ -1,7 +1,7 @@
 /**
- * White-label branding. Every brand-specific value lives here.
+ * Branding. Every brand-specific value lives here.
  * Per-deployment values come from NEXT_PUBLIC_* env vars (see .env.example);
- * the defaults are the "Acme" placeholder brand.
+ * the defaults are the "Acme" brand.
  */
 export const BRAND = {
   name: process.env.NEXT_PUBLIC_BRAND_NAME ?? "Acme Lab",

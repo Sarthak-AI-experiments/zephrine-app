@@ -148,9 +148,3 @@ Python 3.10–3.12 and expect a long first install.
 | `S3_BUCKET_NAME`, `AWS_REGION` | User export |
 
 ---
-
-## White-labelling
-
-Ships with the placeholder brand **Acme Lab** on `example.com`. Brand values are
-settings (`APP_NAME` on the backend, `NEXT_PUBLIC_BRAND_*` on the frontend), so
-most of the rebrand needs no code. See [BRANDING.md](BRANDING.md).

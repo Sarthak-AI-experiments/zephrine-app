@@ -9,4 +9,4 @@ npm run dev
 ```
 
 All brand values live in `src/config/brand.ts` and are driven by the
-`NEXT_PUBLIC_*` variables. See ../BRANDING.md.
+`NEXT_PUBLIC_*` variables.
