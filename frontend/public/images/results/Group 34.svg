@@ -1,0 +1,20 @@
+<svg width="234" height="135" viewBox="0 0 234 135" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group 34">
+<path id="Line 78" d="M27 39.0703H206.762" stroke="#F6EFF9" stroke-width="53" stroke-linecap="round"/>
+<path id="Line 79" d="M45.3604 68.1016L180.289 67.8881" stroke="#F6EFF9" stroke-width="53" stroke-linecap="round"/>
+<path id="Line 80" d="M42.3721 107.602H195.661" stroke="#F6EFF9" stroke-width="53" stroke-linecap="round"/>
+<rect id="Rectangle 1232" x="54.003" y="18.4256" width="68.8664" height="90.1472" rx="13.5" transform="rotate(-13.597 54.003 18.4256)" fill="white" stroke="#CCC2DC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="15 15"/>
+<rect id="Rectangle 1233" x="-1.8106" y="1.10532" width="68.8664" height="90.1472" rx="13.5" transform="matrix(-0.971973 -0.235091 -0.235091 0.971973 179.488 16.5038)" fill="white" stroke="#CCC2DC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="15 15"/>
+<rect id="Rectangle 1231" x="75.4688" y="1.92969" width="84.9598" height="111.006" rx="13.5" fill="white" stroke="#CCC2DC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="15 15"/>
+<circle id="Ellipse 605" cx="118.802" cy="54.2272" r="20.9225" fill="#EBE8EF"/>
+<g id="Group 33">
+<g id="Group 35">
+<path id="Line 76 (Stroke)" fill-rule="evenodd" clip-rule="evenodd" d="M119.622 39.2812C121.726 39.2812 123.431 40.9864 123.431 43.0898V64.508C123.431 66.6114 121.726 68.3165 119.622 68.3165C117.519 68.3165 115.814 66.6114 115.814 64.508V43.0898C115.814 40.9864 117.519 39.2812 119.622 39.2812Z" fill="#9D9E9C"/>
+<path id="Line 77 (Stroke)" fill-rule="evenodd" clip-rule="evenodd" d="M133.32 54.1915C133.32 56.2949 131.615 58 129.512 58L108.094 58C105.99 58 104.285 56.2949 104.285 54.1915C104.285 52.0881 105.99 50.3829 108.094 50.3829L129.512 50.3829C131.615 50.3829 133.32 52.0881 133.32 54.1915Z" fill="#9D9E9C"/>
+</g>
+</g>
+<circle id="Ellipse 606" cx="44.5063" cy="68.3197" r="3.56194" stroke="white" stroke-width="2"/>
+<circle id="Ellipse 608" cx="185.413" cy="108.031" r="3.56194" stroke="white" stroke-width="2"/>
+<circle id="Ellipse 607" cx="177.727" cy="108.031" r="2.56194" fill="#EDEDED"/>
+</g>
+</svg>

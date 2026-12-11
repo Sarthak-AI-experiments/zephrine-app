@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@keyframes skeleton-loading {
+  0% {
+    background-color: hsl(200, 20%, 80%);
+  }
+  100% {
+    background-color: hsl(200, 20%, 95%);
+  }
+}
+
+.skeleton-loader {
+  animation: skeleton-loading 1s linear infinite alternate;
+}
+
+body {
+  	margin: 0; line-height: normal;
+}
+
+:root {
+  --background: #ffffff;
+  --toastify-icon-color-success: #8A2BE2 !important;
+
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --foreground: #ededed;
+  }
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: Inter, Helvetica, sans-serif;
+}
+
+
+.custom-toast {
+  background-color: #FFFFFF; 
+}
+
+.custom-toast .Toastify__progress-bar {
+  background-color: #8A2BE2 !important; 
+}
+
+.custom-toast .Toastify__toast--success {
+  color: #8A2BE2 !important; 
+}
+
+.custom-toast .Toastify__toast--error .Toastify__progress-bar{
+  background-color: #e81d1d !important; 
+}
