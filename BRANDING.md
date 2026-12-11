@@ -36,9 +36,9 @@ placeholder brand, **Acme Lab**, on **example.com**.
 
 ## Changes from the source repos
 
-- Python package `Velo/` renamed to `server/` (run `uvicorn server.app.main:app`).
+- The Python package lives in `server/` (run `uvicorn server.app.main:app`).
 - All hard-coded hosts removed from the frontend (≈50 call sites) and backend;
   they now come from config.
 - Removed: original logo and favicon, editor lock files, a scratch script with a
   personal path, links to private Colab notebooks, and a GCP service-account filename.
-- `velo_db-users_script.py` renamed to `export_users.py`.
+- The user-export script is `export_users.py`.
